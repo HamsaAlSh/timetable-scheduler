@@ -1,0 +1,53 @@
+{
+    "rooms": [
+        {
+            "name": "Hall 1",
+            "type": "hall"
+        },
+        {
+            "name": "Hall 4",
+            "type": "hall"
+        },
+        {
+            "name": "Lab 1G",
+            "type": "lab"
+        },
+        {
+            "name": "Lab 2G",
+            "type": "lab"
+        },
+        {
+            "name": "Lab 7",
+            "type": "lab"
+        }
+    ],
+    "teachers": [],
+    "courses": [
+        {
+            "name": "Intelligent Search Algorithms",
+            "batches": [
+                "SE-4",
+                "AI-4",
+                "NET-4"
+            ],
+            "doctor": "Dr. Basel Alkhatib + Dr. Khaled Omar",
+            "theoryHours": 2
+        },
+        {
+            "name": "Software Engineering 1",
+            "batches": [
+                "SE-4"
+            ],
+            "doctor": "Dr. Said Abu Trab",
+            "theoryHours": 3
+        },
+        {
+            "name": "Neural Networks",
+            "batches": [
+                "AI-4"
+            ],
+            "doctor": "Dr. George Karraz",
+            "theoryHours": 3
+        }
+    ]
+}

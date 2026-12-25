@@ -1,0 +1,24 @@
+{
+  "rooms": [
+    { "name": "Hall1", "type": "hall", "busy": { "Sunday": [[8.5, 10.5]] } },
+    { "name": "Lab1", "type": "lab" }
+  ],
+  "teachers": [
+    { "name": "Dr.Basel", "available": { "Sunday": [[8.5, 12.5]], "Tuesday": [[10.5, 14.5]] } },
+    { "name": "Dr.Khaled", "available": { "Sunday": [[8.5, 12.5]], "Monday": [[8.5, 12.5]] } },
+    { "name": "Eng.Omar", "available": { "Monday": [[9.5, 13.5]], "Wednesday": [[11.5, 16.5]] } },
+    { "name": "Eng.Nour", "available": { "Sunday": [[10.5, 17.5]], "Tuesday": [[8.5, 17.5]] } }
+  ],
+  "courses": [
+    { "name": "Search Algorithms", "batches": ["AI-4"], "doctor": "Dr.Basel", "theoryHours": 2,
+      "labHours": 2, "labs": [
+        { "groups": [1], "teacher": "Eng.Omar" },
+        { "groups": [2], "teacher": "Eng.Omar" }
+      ] },
+    { "name": "Neural Networks", "batches": ["AI-4"], "doctor": "Dr.Khaled", "theoryHours": 2,
+      "labHours": 2, "labs": [
+        { "groups": [1], "teacher": "Eng.Nour" },
+        { "groups": [2], "teacher": "Eng.Nour" }
+      ] }
+  ]
+}
